@@ -2,12 +2,12 @@
 
 ## General Concepts
 
-Stream - A stream of all the latest posts.
-Projects - A showcase page with links to all the implemented projects.
-Comparison - Compares different languages trying to do the same thing
-Cookbook - Simple themes and how they can best be implemented with different frameworks and languages
-Search - A search engine that tries to find content in the blog.
-Reflection - A page for more thought through ideas.
+* Stream - A stream of all the latest posts.
+* Projects - A showcase page with links to all the implemented projects.
+* Comparison - Compares different languages trying to do the same thing
+* Cookbook - Simple themes and how they can best be implemented with different frameworks and languages
+* Search - A search engine that tries to find content in the blog.
+* Reflection - A page for more thought through ideas.
 
 ## Blogpost
 
